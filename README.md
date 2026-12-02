@@ -167,14 +167,15 @@ Students are encouraged to:
 ```text
 AA-5750-Contemporary_Issues_In_Analytics/
 │
-├── AA-5750 Week-1 2/    # Data Augmentation
-├── AA-5750 Week-2/      # Multilayer Perceptrons (MLPs)
-├── AA-5750 Week-3/      # Residual Networks (ResNets)
-├── AA-5750 Week-4/      # ResNet: Advanced Exploration
-├── AA-5750 Week-5/      # LSTMs and GRUs
-├── AA-5750 Week-6/      # Transformers and BERT
-├── AA-5750 Week-7/      # AI Agents
-├── AA-5750 Week-8/      # Retrieval-Augmented Generation (RAG)
+├── AA-5750 Week-1/            # Data Augmentation
+├── AA-5750 Week-2/            # Multilayer Perceptrons (MLPs)
+├── AA-5750 Week-3/            # Residual Networks (ResNets)
+├── AA-5750 Week-4/            # ResNet: Advanced Exploration
+├── AA-5750 Week-5/            # LSTMs and GRUs
+├── AA-5750 Week-6/            # Transformers and BERT (not yet uploaded)
+├── AA 5750 Week-7/            # AI Agents
+├── AA-5750 Week-8/            # Retrieval-Augmented Generation (RAG)
+├── Hugging Face Deployment/   # CNN model deployment app
 │
 └── README.md
 ```
