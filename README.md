@@ -54,7 +54,7 @@ Build a foundation in neural network architecture, learning, and optimization. E
 - Training, validation, and testing
 - Overfitting, generalization, and model evaluation
 
-### Week 3 — Residual Networks (ResNets)
+### Week 3 — Convolutional Neural Networks (CNNs)
 
 Study the evolution of deep neural networks, beginning with convolutional neural network (CNN) foundations and progressing to residual learning. Examine how convolutional layers extract hierarchical visual features and how skip connections help train deeper architectures.
 
@@ -169,7 +169,7 @@ AA-5750-Contemporary_Issues_In_Analytics/
 │
 ├── AA-5750 Week-1/            # Data Augmentation
 ├── AA-5750 Week-2/            # Multilayer Perceptrons (MLPs)
-├── AA-5750 Week-3/            # Residual Networks (ResNets)
+├── AA-5750 Week-3/            # Convolutional Neural Networks (CNNs)
 ├── AA-5750 Week-4/            # ResNet: Advanced Exploration
 ├── AA-5750 Week-5/            # LSTMs and GRUs
 ├── AA-5750 Week-6/            # Transformers and BERT (not yet uploaded)
